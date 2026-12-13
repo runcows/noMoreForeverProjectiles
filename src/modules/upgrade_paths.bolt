@@ -1,5 +1,5 @@
 function ~/kill_old_item_display:
-    append function_tag load:post_load {"values":[(~/)]}
+    append function_tag minecraft:load {"values":[(~/)]}
     
     # Kill ancient item display
     # From pre-forceloaded chunk
@@ -11,7 +11,7 @@ function ~/kill_old_item_display:
         if score #origin_loaded rc_forever_projectiles.data matches 0 run forceload remove 0 0
 
 function ~/remove_forceload_chunk:
-    append function_tag load:post_load {"values":[(~/)]}
+    append function_tag minecraft:load {"values":[(~/)]}
 
     # Delete forceloaded chunk and item display
     # Not needed due to number providers (26.3)
