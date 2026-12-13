@@ -29,7 +29,7 @@ pipeline:
 
 meta:
   supported_versions: [
-    "26.3"
+    "26.4"
   ]
   copy_files:
     data_pack:
