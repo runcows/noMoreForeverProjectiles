@@ -3,7 +3,7 @@ name: No More Forever Projectiles
 author: runcows
 description: Arrows and Tridents can break more blocks!
 
-version: 2.0.0
+version: 2.0.1
 
 output: out
 
@@ -29,7 +29,8 @@ pipeline:
 
 meta:
   supported_versions: [
-    "26.4"
+    "26.4",
+    "26.4.1"
   ]
   copy_files:
     data_pack:
